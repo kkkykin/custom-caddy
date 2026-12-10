@@ -34,6 +34,7 @@ env:
     --with github.com/mholt/caddy-ratelimit
     --with github.com/kkkykin/caddy-random
     --with github.com/Javex/caddy-fail2ban
+    --with github.com/mholt/caddy-webdav
 # git.gorbe.io/caddy/geoip
 # github.com/monobilisim/caddy-ip-list
 # github.com/tuzzmaniandevil/caddy-dynamic-clientip
